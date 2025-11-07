@@ -125,6 +125,7 @@ T List<T>::Search(T key)
 		}
 		temp = temp->Next;
 	}
+	return NULL;
 }
 
 //------------- 2 --------------
